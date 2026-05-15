@@ -1,0 +1,17 @@
+{
+  "name": "GYM·CODE",
+  "short_name": "GymCode",
+  "description": "Entrenamiento personalizado con conteo BLE automático de repeticiones.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='32' fill='%230a0a0b'/><text y='140' x='20' font-size='120' font-family='monospace' font-weight='700' fill='%23D8FF3A'>G</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

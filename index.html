@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="GymCode" />
+  <meta name="description" content="Entrenamiento personalizado con conteo BLE automático de repeticiones." />
+
+  <title>GYM·CODE</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230a0a0b'/><text y='22' x='4' font-size='18' font-family='monospace' font-weight='700' fill='%23D8FF3A'>G</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ── Centered app shell ─────────────────────────────────── -->
+  <div class="app-shell">
+
+    <!-- BLE Status Bar (always visible, always centered) -->
+    <div id="ble-status-bar" role="status" aria-live="polite">
+      <div class="ble-dot ble-disconnected"></div>
+      <span class="ble-text mono">Dispositivo desconectado</span>
+      <button class="ble-btn" id="ble-connect-btn" aria-label="Conectar dispositivo BLE">Conectar</button>
+    </div>
+
+    <!-- Main content area -->
+    <main id="main-content" role="main">
+      <!-- Rendered by app.js -->
+    </main>
+
+    <!-- Bottom navigation -->
+    <nav id="bottom-nav" aria-label="Navegación principal" style="display:none">
+      <button class="nav-btn active" data-view="home" id="nav-home" aria-label="Hoy">
+        <span class="nav-icon" aria-hidden="true">🏋️</span>
+        Hoy
+      </button>
+      <button class="nav-btn" data-view="history" id="nav-history" aria-label="Historial">
+        <span class="nav-icon" aria-hidden="true">📊</span>
+        Historial
+      </button>
+      <button class="nav-btn" data-view="profile" id="nav-profile" aria-label="Perfil">
+        <span class="nav-icon" aria-hidden="true">👤</span>
+        Perfil
+      </button>
+    </nav>
+
+  </div><!-- /.app-shell -->
+
+  <!-- ── Scripts (order matters) ────────────────────────────── -->
+  <script src="js/data.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ble.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
